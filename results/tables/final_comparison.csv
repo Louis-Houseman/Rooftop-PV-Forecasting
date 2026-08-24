@@ -1,0 +1,4 @@
+model,test_mae,test_rmse,test_r2,runtime_seconds,best_hyperparameters
+Persistence,0.38853180408477783,0.7609316941182753,0.507453441619873,0.0,n/a
+Ridge,0.26671651005744934,0.45480870797590894,0.8240401744842529,38.384130001068115,"alpha=100.0, lookback_hours=12"
+GRU,0.18172894418239594,0.4276890491177138,0.8443990349769592,988.7975673675537,"{""lookback_hours"": 12, ""hidden_size"": 64, ""dropout"": 0.1, ""learning_rate"": 0.001, ""batch_size"": 64, ""loss"": ""mae"", ""feature_set"": ""autoregressive_plus_one_weather""}"

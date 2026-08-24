@@ -1,0 +1,11 @@
+feature_set,val_mae_kW
+autoregressive_only,0.627
+all_weather,0.6632
+autoregressive_plus_irradiance,0.6733
+autoregressive_plus_temperature,0.6709
+autoregressive_plus_relative_humidity,0.6581
+autoregressive_plus_rainfall,0.6612
+autoregressive_plus_visibility,0.6621
+autoregressive_plus_sea_level_pressure,0.6643
+autoregressive_plus_wind_speed,0.654
+autoregressive_plus_wind_direction,0.6714

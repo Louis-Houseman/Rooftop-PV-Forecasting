@@ -1,0 +1,4 @@
+model,pooled_test_mae,pooled_test_rmse,pooled_test_r2,runtime_seconds
+Persistence,0.8849,2.2414,0.3938,0.0274
+Ridge,0.881,1.6164,0.6847,1.2156
+GRU,0.4044,1.1439,0.8421,1876.4632

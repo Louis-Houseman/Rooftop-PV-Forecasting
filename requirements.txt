@@ -1,0 +1,9 @@
+# Python 3.11. Notebook imports torch before numpy/pandas on Windows
+# to avoid the libiomp5md.dll OpenMP clash with MKL.
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+torch>=2.2
+jupyter>=1.0
+ipython>=8.0

@@ -1,0 +1,2 @@
+variable,value,lookback_hours,hidden_size,dropout,learning_rate,batch_size,val_mae_kW,runtime_seconds,epochs_run
+anchor,,6,64,0.0,0.001,64,,0.0,0

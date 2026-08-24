@@ -1,0 +1,60 @@
+site_id,split
+CYT (Station 2),test
+S H Ho Sports Hall,test
+SQ Apartment1-12,test
+SQ Apartment13-24,test
+SQ Block Q (Phrase 2),test
+SQ Block R,test
+SQ1,test
+UG Hall4,test
+Wong Check She Research Centre,test
+Zone J1,test
+CYT (Station 1),train
+LSK North,train
+LSK South,train
+SQ Apartment25-36,train
+SQ Apartment37-48,train
+SQ Apartment37-48 Flexible PV,train
+SQ Block P,train
+SQ Block S,train
+SQ10,train
+SQ11,train
+SQ12,train
+SQ13,train
+SQ14,train
+SQ15,train
+SQ16,train
+SQ17,train
+SQ18,train
+SQ2,train
+SQ3,train
+SQ4,train
+SQ567,train
+SQ567 Flexible PV,train
+SQ8,train
+Shaw Auditorium,train
+Tower A,train
+UG Hall2 RF,train
+UG Hall3,train
+UG Hall4 Flexible PV,train
+UG Hall6,train
+UG Hall7 Flexible PV,train
+UG Hall9,train
+Zone A1,train
+Zone A2,train
+Zone A5,train
+Zone A6,train
+Zone A7,train
+Zone D,train
+Zone L1(Station 2),train
+Zone L2,train
+Indoor Sports Centre,val
+Library,val
+SQ Block Q,val
+SQ19,val
+SQ9,val
+UG Hall2 2F,val
+UG Hall7,val
+UG Hall8,val
+Zone A4,val
+Zone L1 (Station 1),val

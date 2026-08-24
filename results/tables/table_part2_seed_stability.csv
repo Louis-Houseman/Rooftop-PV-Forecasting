@@ -1,0 +1,4 @@
+use_metadata,lookback_hours,hidden_size,dropout,learning_rate,batch_size,val_mae_kW,runtime_seconds,n_train_windows,n_input_features,epochs_run,seed
+False,3,128,0.0,0.001,128,0.6192,548.4736,82962,7,10,42
+False,3,128,0.0,0.001,128,0.6157,941.3455,82962,7,10,123
+False,3,128,0.0,0.001,128,0.6263,537.8997,82962,7,10,999

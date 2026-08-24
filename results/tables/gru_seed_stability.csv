@@ -1,0 +1,4 @@
+seed,val_mae_kW,runtime_seconds,epochs_run
+42,0.2708,522.4,10
+123,0.2714,531.7,10
+999,0.2737,527.0,10

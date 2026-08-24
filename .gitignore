@@ -1,0 +1,26 @@
+# Raw dataset (~1 GB unzipped). Download from Dryad; see solar_data/README.md.
+solar_data/Dataset/
+solar_data/**/*.csv
+solar_data/**/*.xlsx
+solar_data/**/*.xls
+solar_data/**/*.ttl
+*.zip
+
+# Local re-runs of the notebook / CLI
+outputs*/
+outputs_cw2*/
+.venv/
+venv/
+env/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.python-version
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
